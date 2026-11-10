@@ -1,0 +1,37 @@
+export type Asset = { id: string; path: string; alt: string; aspectRatio: string; focalPosition: string; sample: boolean };
+const slot = (id:string, alt:string, aspectRatio='16 / 10'): Asset => ({id,path:`/images/${id}.svg`,alt,aspectRatio,focalPosition:'50% 50%',sample:true});
+export const assets: Record<string, Asset> = Object.fromEntries([
+...['me-time','tous-design-system','digicaRepro','my-babylon','swiftmaids'].flatMap(slug => [slot(`${slug}-cover`,`${slug} illustrative project cover`), ...[1,2,3].map(n=>slot(`${slug}-gallery-${n}`,`${slug} illustrative design exploration ${n}`))]),
+{id:'me-time-cover',path:'/images/home-work-me-time.jpg',alt:'Me Time reading and scheduling interface on a mobile phone',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'me-time-gallery-1',path:'/images/me-time2.jpg',alt:'Me Time reading overview on a phone between stone blocks',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'me-time-gallery-2',path:'/images/me-time3.jpg',alt:'Me Time completed reading session and recommended articles',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'me-time-gallery-3',path:'/images/me-time4.jpg',alt:'Me Time saved-content queue with Read Now and Read Later actions',aspectRatio:'3 / 2',focalPosition:'50% 50%',sample:false},
+{id:'tous-design-system-cover',path:'/images/home-work-tous-ds.jpg',alt:'Tous Design System semantic tokens and color foundations',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'tous-design-system-gallery-1',path:'/images/tous-ds2.jpg',alt:'Tous Design System date pickers, form fields, text areas, file uploaders and dropdown variants',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'tous-design-system-gallery-2',path:'/images/tous-ds3.jpg',alt:'Tous Design System progress indicators, verification inputs, buttons and notification components',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'tous-design-system-gallery-3',path:'/images/tous-ds4.jpg',alt:'Tous Design System radius, spacing, grid, blur and Persian typography documentation',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'digicaRepro-cover',path:'/images/home-work-digicarepro.jpg',alt:'DigiCarePro clinical dashboard with scheduled visits and team performance',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'digicaRepro-gallery-1',path:'/images/digicarepro2.jpg',alt:'DigiCarePro dashboard, patient records and care scheduling interfaces',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'digicaRepro-gallery-2',path:'/images/digicarepro3.jpg',alt:'DigiCarePro sign-in, patient directory, budgets and employee time sheets',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'digicaRepro-gallery-3',path:'/images/digicarepro4.jpg',alt:'DigiCarePro clinical status reports, patient lists and patient details',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'my-babylon-cover',path:'/images/home-work-my-babylon.jpg',alt:'My Babylon mobile banking overview and transaction screens',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'my-babylon-gallery-1',path:'/images/my-babylon2.jpg',alt:'My Babylon onboarding, face recognition, phone verification, login and top-up screens',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'my-babylon-gallery-2',path:'/images/my-babylon3.jpg',alt:'My Babylon transactions, services and profile security screens',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'my-babylon-gallery-3',path:'/images/my-babylon4.jpg',alt:'My Babylon mobile banking flows including authentication, account overview and payment confirmation',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'swiftmaids-cover',path:'/images/home-work-swiftmaids.jpg',alt:'Swiftmaids cleaning service website homepage and service sections',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'swiftmaids-gallery-1',path:'/images/swiftmaids2.jpg',alt:'Swiftmaids window cleaning service, equipment and frequently asked questions',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'swiftmaids-gallery-2',path:'/images/swiftmaids3.jpg',alt:'Swiftmaids responsive mobile pages with booking form, benefits and cleaning transformations',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'swiftmaids-gallery-3',path:'/images/swiftmaids4.jpg',alt:'Swiftmaids quote form, service benefits and before-and-after cleaning sections',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+...[
+  ['me-time','home-work-me-time','Me Time reading and scheduling interface on a mobile phone'],
+  ['tous-design-system','home-work-tous-ds','Tous Design System semantic tokens and color foundations'],
+  ['digicaRepro','home-work-digicarepro','DigiCarePro clinical dashboard with visits and team performance'],
+  ['my-babylon','home-work-my-babylon','My Babylon mobile banking overview and transaction screens'],
+  ['swiftmaids','home-work-swiftmaids','Swiftmaids website homepage and cleaning service sections'],
+].map(([slug,file,alt])=>({id:`${slug}-home-cover`,path:`/images/${file}.jpg`,alt,aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false})),
+...['negah','golrang','nikaro','factory','roshdana','audit'].map(id=>slot(id,`${id} illustrative project preview`)),
+{id:'tous-foundation',path:'/images/tous-ds4.jpg',alt:'Tous Design System typography, spacing, grid and radius foundations',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
+{id:'tous-components',path:'/images/tous-ds3.jpg',alt:'Tous Design System buttons, inputs, progress indicators and notification components',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
+{id:'tous-documentation',path:'/images/tous-ds2.jpg',alt:'Tous Design System documented date picker, form field and dropdown variants',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
+{id:'amin-portrait',path:'/images/amin-portrait.jpg',alt:'Portrait of Amin Nemati outdoors',aspectRatio:'4 / 5',focalPosition:'50% 30%',sample:false}
+].map(asset=>[asset.id,asset]));

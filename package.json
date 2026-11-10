@@ -1,0 +1,6 @@
+{
+  "name": "amin-nemati-portfolio", "version": "1.0.0", "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "prestart": "npm run build", "start": "next start", "typecheck": "tsc --noEmit", "check:smoke": "node scripts/smoke.mjs" },
+  "dependencies": { "next": "latest", "react": "latest", "react-dom": "latest", "@kashi-ui/react": "2.0.0", "@kashi-ui/css": "2.0.0", "@kashi-ui/icons": "2.0.0", "gsap": "latest", "@gsap/react": "latest", "lenis": "latest" },
+  "devDependencies": { "typescript": "latest", "@types/node": "latest", "@types/react": "latest", "@types/react-dom": "latest" }
+}
