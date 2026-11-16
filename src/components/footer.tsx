@@ -2,7 +2,7 @@
 
 import { socialProfiles } from '@/lib/content';
 
-const links = [['Home','top'],['About','about'],['Selected Work','work'],['What I Do','capabilities'],['Design System','design-systems'],['Process','process']];
+const links = [['Home','top'],['About','about'],['Experiences','experience'],['Showcases','work'],['What I Do','capabilities'],['Process','process']];
 
 function SocialIcon({name}:{name:string}) {
   const paths: Record<string, React.ReactNode> = {

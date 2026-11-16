@@ -9,3 +9,5 @@ test-results/
 *.log
 RUN-VERIFICATION.json
 CHAT-VERIFICATION.json
+
+.playwright-cli/

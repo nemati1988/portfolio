@@ -30,8 +30,8 @@ export const assets: Record<string, Asset> = Object.fromEntries([
   ['swiftmaids','home-work-swiftmaids','Swiftmaids website homepage and cleaning service sections'],
 ].map(([slug,file,alt])=>({id:`${slug}-home-cover`,path:`/images/${file}.jpg`,alt,aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false})),
 ...['negah','golrang','nikaro','factory','roshdana','audit'].map(id=>slot(id,`${id} illustrative project preview`)),
-{id:'tous-foundation',path:'/images/tous-ds4.jpg',alt:'Tous Design System typography, spacing, grid and radius foundations',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
-{id:'tous-components',path:'/images/tous-ds3.jpg',alt:'Tous Design System buttons, inputs, progress indicators and notification components',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
-{id:'tous-documentation',path:'/images/tous-ds2.jpg',alt:'Tous Design System documented date picker, form field and dropdown variants',aspectRatio:'16 / 10',focalPosition:'50% 50%',sample:false},
+{id:'tous-foundation',path:'/images/tous-ds4.jpg',alt:'Tous Design System typography, spacing, grid and radius foundations',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'tous-components',path:'/images/tous-ds3.jpg',alt:'Tous Design System buttons, inputs, progress indicators and notification components',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
+{id:'tous-documentation',path:'/images/tous-ds2.jpg',alt:'Tous Design System documented date picker, form field and dropdown variants',aspectRatio:'16 / 9',focalPosition:'50% 50%',sample:false},
 {id:'amin-portrait',path:'/images/amin-portrait.jpg',alt:'Portrait of Amin Nemati outdoors',aspectRatio:'4 / 5',focalPosition:'50% 30%',sample:false}
 ].map(asset=>[asset.id,asset]));

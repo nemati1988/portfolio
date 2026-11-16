@@ -1,5 +1,6 @@
 export const email = 'amin.nemati3@gmail.com';
 export const contactPreferences = {
+  availability: 'Available for new projects',
   location: 'Mashhad, Iran (Ready to relocate)',
   openTo: ['Full-time Opportunities', 'Remote Opportunities', 'Projects', 'Design Systems', 'B2B Products'],
 };
@@ -9,12 +10,13 @@ export const socialProfiles = [
   { name: 'Behance', href: 'https://www.behance.net/amin_nemati' },
   { name: 'Figma', href: 'https://www.figma.com/@amin_nemati' },
 ];
-export const resume = 'https://drive.google.com/file/d/1j0LvUEWV6tPRLjKSewy3b4QQXVx7CmYz/view';
-export const intro = 'I’m Amin Nemati, a Product Designer based in Mashhad, Iran. I have over four years of experience designing enterprise and consumer products, including mobile apps, dashboards, and design systems. I simplify complex workflows through information architecture, user flows, and interface design, working closely with technical teams.';
+export const resume = 'https://drive.google.com/file/d/1_I3w5Ly9wECDn4ydS7ZCjrcepGnlpK6K/view';
+export const intro = 'I’m Amin Nemati, a Product Designer based in Mashhad, Iran. I design enterprise and consumer apps, dashboards, and design systems, working closely with engineers.';
 export const bio = [
-'I’m Amin Nemati, a Product Designer based in Mashhad, Iran. I design enterprise and consumer products, including mobile apps, dashboards, and design systems. I use information architecture, user flows, and UI design to simplify complex tasks and work with engineers to carry those decisions into implementation.',
-'I care about the experience people have with a product and the value it delivers to the business. I use AI to explore a problem and generate ideas, then weigh user needs, product requirements, and technical constraints before deciding what to design.',
-'I studied Computer Software Engineering. At Roshdana, I also led education programs and supported junior designers. Those experiences inform how I work with engineering teams and explain design decisions.'
+'I am Amin Nemati, a product designer with four years of experience in B2B and B2C products, including mobile apps and dashboards.',
+'I have tackled complex problems and workflows, handling information architecture, user flow design, wireframing, and UI design. I also have experience collaborating with technical teams during product design.',
+'I create design systems for products, focusing on enhancing user experience and delivering business value.',
+'I use AI to enhance design through research and analysis, speeding up decision-making. However, I balance user needs, product requirements, and technical constraints.'
 ];
 export const projects = [
 {slug:'me-time',platform:'Mobile Application', name:'Me Time Feature', category:'Concept Case Study · Mobile App', summary:'A LinkedIn concept that helps people revisit saved posts and articles through reading schedules and reminders.', year:'2026', duration:'2 weeks', role:'Research, Strategy, UI Design', tags:'Conceptual, UI Design, Case Study', overview:"Me Time is a conceptual feature designed for LinkedIn to help users make better use of their saved content. The project addresses a common challenge: while users frequently save valuable posts and articles, they often never return to read them. By introducing personalized reading schedules and timely reminders, Me Time bridges the gap between saving content and actually consuming it, encouraging a more intentional and consistent learning experience.", gallery:['Reading overview','Reading schedule','Reminder flow'], external:'https://dribbble.com/shots/27572864-UX-UI-Case-Study-Me-Time-Feature', externalLabel:'Published case study'},
@@ -65,7 +67,6 @@ export const credentials = [
 ['Product & UX','Information architecture, user flows, wireframing, interactive prototyping, UX audits, AI-assisted research, enterprise workflows, and e-commerce UX.'],
 ['UI & Design Systems','Design system architecture, component libraries, style guides, responsive web and mobile UI, and design tokens.'],
 ['Technical & Collaboration','Advanced Figma, developer handoff, HTML/CSS/JavaScript fundamentals, Agile, and cross-functional collaboration.'],
-['Certifications','Figma: Handing off to Developers · Figma for UX Design · Figma Essential Training: The Basics · Roshdamoozi'],
 ['Languages','Persian (native) · English (professional working proficiency)']
 ];
 export const fallback = 'That information is not available on this portfolio.';
